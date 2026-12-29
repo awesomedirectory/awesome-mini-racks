@@ -17,6 +17,7 @@ A 10-inch rack is half the width of a standard 19-inch rack and uses the same 1U
 ## Planning Tools
 *Check the fit before you spend a weekend printing.*
 
+* [EIA-310 Rack Fit Calculator](https://github.com/BayProto/rack-fit-calculator) - Open-source side-by-side clearance checker for 10-inch and 19-inch racks.
 * [PrintableRacks](https://printableracks.com) - Free browser-based 3D planner for 10-inch racks. Pick a printable or ready-made frame, add gear from a catalog of about 700 parts, and it flags parts that will not fit (rail standard, U slots, width, depth, headroom above shelves). Outputs a list of what to print and what to buy.
 * [RackArchitect MCP](https://github.com/itAlex240/rack-architect-mcp) - Open-source rack-as-code planner for 10-inch and 19-inch racks, with a clearance solver and parametric STL generation.
 
